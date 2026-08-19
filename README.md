@@ -18,4 +18,3 @@ I'm an **Engineering Student** and a software developer passionate about buildin
 * 2nd-year Engineering Student.
 * Focused on Software Architecture, Cybersecurity, and Technical Project Management.
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=DenverCoder1)](https://git.io/streak-stats)
